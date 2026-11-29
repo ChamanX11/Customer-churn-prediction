@@ -1,0 +1,274 @@
+/* .stApp {
+    background-color: #0b1120;
+    color: #e5e7eb;
+}
+
+/* Main content spacing */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    max-width: 1500px;
+}
+
+/* Main headings */
+h1, h2, h3 {
+    color: #f8fafc !important;
+    font-weight: 700 !important;
+}
+
+p, label, span {
+    color: #cbd5e1;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #111827;
+    border-right: 1px solid #263449;
+}
+
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3 {
+    color: #22d3ee !important;
+}
+
+/* Metric cards */
+div[data-testid="stMetric"] {
+    background-color: #111c30;
+    border: 1px solid #263449;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #94a3b8 !important;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #22d3ee !important;
+    font-weight: 700;
+}
+
+/* Buttons */
+.stButton > button {
+    background: linear-gradient(90deg, #0891b2, #6366f1);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 0.55rem 1.2rem;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.stButton > button:hover {
+    border: 1px solid #67e8f9;
+    color: white;
+}
+
+/* Input fields */
+.stTextInput input,
+.stNumberInput input,
+.stSelectbox div[data-baseweb="select"],
+.stMultiSelect div[data-baseweb="select"] {
+    background-color: #111c30;
+    color: #f8fafc;
+    border-radius: 8px;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab"] {
+    color: #cbd5e1;
+    font-weight: 600;
+}
+
+.stTabs [aria-selected="true"] {
+    color: #22d3ee !important;
+}
+
+/* Data tables */
+div[data-testid="stDataFrame"] {
+    border: 1px solid #263449;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Dividers */
+hr {
+    border-color: #263449;
+}
+
+/* Success, warning and error messages */
+div[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+/* Download buttons */
+.stDownloadButton > button {
+    background-color: #172554;
+    color: #67e8f9;
+    border: 1px solid #2563eb;
+    border-radius: 9px;
+}
+
+/* Hide Streamlit's default top decoration */
+div[data-testid="stDecoration"] {
+    display: none;
+} 
+
+/* =================================
+   CUSTOMER CHURN INTELLIGENCE
+   CINEMATIC DESIGN SYSTEM
+================================= */
+
+.stApp {
+    background:
+        radial-gradient(
+            circle at 10% 5%,
+            rgba(37, 99, 235, 0.13),
+            transparent 30%
+        ),
+        linear-gradient(
+            135deg,
+            #080d18,
+            #101a2d,
+            #0b1220
+        );
+
+    color: #edf4ff;
+}
+
+/* Main layout */
+
+.block-container {
+    max-width: 1450px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* Sidebar */
+
+[data-testid="stSidebar"] {
+    background: #0b1220;
+    border-right: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+/* Main headings */
+
+h1, h2, h3 {
+    color: #f1f5ff;
+    letter-spacing: -0.5px;
+}
+
+/* Hero section */
+
+.hero {
+    background: linear-gradient(
+        120deg,
+        rgba(30, 64, 120, 0.75),
+        rgba(30, 41, 70, 0.85),
+        rgba(76, 29, 149, 0.35)
+    );
+
+    border: 1px solid rgba(96, 165, 250, 0.25);
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 25px;
+
+    animation: fadeUp 0.8s ease-out;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.2);
+}
+
+/* KPI cards */
+
+[data-testid="stMetric"] {
+    background: rgba(20, 34, 56, 0.85);
+    border: 1px solid rgba(96, 165, 250, 0.17);
+    border-radius: 16px;
+    padding: 20px;
+
+    transition: all 0.3s ease;
+}
+
+[data-testid="stMetric"]:hover {
+    transform: translateY(-5px);
+    border-color: #60a5fa;
+    box-shadow: 0 10px 30px rgba(37,99,235,0.16);
+}
+
+/* Charts */
+
+[data-testid="stPlotlyChart"] {
+    background: rgba(17, 28, 48, 0.7);
+    border: 1px solid rgba(96, 165, 250, 0.15);
+    border-radius: 16px;
+    padding: 10px;
+    transition: border-color 0.3s ease;
+}
+
+[data-testid="stPlotlyChart"]:hover {
+    border-color: rgba(96, 165, 250, 0.55);
+}
+
+/* Buttons */
+
+.stButton > button,
+.stDownloadButton > button {
+    background: linear-gradient(
+        110deg,
+        #2563eb,
+        #6366f1
+    );
+
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    transition: all 0.25s ease;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 22px rgba(59,130,246,0.3);
+}
+
+/* Input fields */
+
+.stTextInput input,
+.stNumberInput input,
+.stSelectbox div[data-baseweb="select"] {
+    background: #152238;
+    border-radius: 10px;
+}
+
+/* Dividers */
+
+hr {
+    border-color: rgba(148, 163, 184, 0.15);
+}
+
+/* Animations */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
